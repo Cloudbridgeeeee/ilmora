@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#f5f3ee"/>
+  <rect width="1200" height="630" fill="#fbeee2"/>
   <rect x="770" y="0" width="430" height="630" fill="#233d4d"/>
   <g transform="translate(80 78) scale(0.9)"><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="#233d4d" /><circle cx="50" cy="14" r="5" fill="#fe7f2d" /></g>
-  <text x="152" y="122" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#0f171d" letter-spacing="-1">Ilmora</text>
-  <text x="80" y="300" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0f171d" letter-spacing="-2">Data that tells you</text>
-  <text x="80" y="376" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0f171d" letter-spacing="-2">where learners need</text>
-  <text x="80" y="452" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0f171d" letter-spacing="-2">help.</text>
+  <text x="152" y="122" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#0f171d" letter-spacing="-1">Ilmora</text>
+  <text x="80" y="300" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0f171d" letter-spacing="-2">Data that tells you</text>
+  <text x="80" y="376" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0f171d" letter-spacing="-2">where learners need</text>
+  <text x="80" y="452" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0f171d" letter-spacing="-2">help.</text>
   <rect x="80" y="498" width="160" height="6" rx="3" fill="#fe7f2d"/>
-  <g transform="translate(820 150) scale(3.2)"><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="#fe7f2d" /><circle cx="50" cy="14" r="5" fill="#f5f3ee" /></g>
-  <text x="820" y="420" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f3ee" fill-opacity=".85">Find struggling</text>
-  <text x="820" y="454" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f3ee" fill-opacity=".85">classrooms before</text>
-  <text x="820" y="488" font-family="Nunito Sans, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f3ee" fill-opacity=".85">exams do.</text>
+  <g transform="translate(820 150) scale(3.2)"><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="#fe7f2d" /><circle cx="50" cy="14" r="5" fill="#fbeee2" /></g>
+  <text x="820" y="420" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#fbeee2" fill-opacity=".85">Find struggling</text>
+  <text x="820" y="454" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#fbeee2" fill-opacity=".85">classrooms before</text>
+  <text x="820" y="488" font-family="Bricolage Grotesque, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#fbeee2" fill-opacity=".85">exams do.</text>
 </svg>

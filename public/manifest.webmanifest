@@ -4,8 +4,8 @@
   "description": "AI early-warning software that combines exam results, attendance and teacher-deployment data so state education boards can see which schools and subjects need support, and plan teacher postings and interventions with evidence.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f5f3ee",
-  "theme_color": "#f5f3ee",
+  "background_color": "#fbeee2",
+  "theme_color": "#fbeee2",
   "icons": [
     {
       "src": "/favicon.svg",

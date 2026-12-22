@@ -1,23 +1,23 @@
 /* Brand tokens for Ilmora. Slate blue and chalk orange: a classroom board with a bright marker.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Nunito Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-sans: "Nunito Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f5f3ee;
-  --color-surface: #fbfaf9;
-  --color-raised: #e5e4df;
+  --color-canvas: #fbeee2;
+  --color-surface: #fdf9f4;
+  --color-raised: #eadfd4;
   --color-ink: #0f171d;
-  --color-soft: #4f5558;
-  --color-faint: #8e9090;
+  --color-soft: #515354;
+  --color-faint: #918d89;
   --color-line: #0f171d;
   --color-accent: #233d4d;
   --color-accent2: #fe7f2d;
-  --color-accent3: #f8ccac;
-  --color-mint: #dadbd9;
+  --color-accent3: #fcc8a4;
+  --color-mint: #dfd7cf;
   --color-deep: #192c37;
-  --color-on-accent: #f5f3ee;
+  --color-on-accent: #fbeee2;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -29,6 +29,6 @@
 
 :root {
   color-scheme: light;
-  --display-weight: 750;
+  --display-weight: 800;
   --display-tracking: -0.035em;
 }
