@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Ilmora.
 - Founder: Halima Abdullahi (Founder & CEO)
 - Co-founder: Uchenna Agu (Co-founder & CTO)
 - Co-founder: Ayodele Ogunleye (Co-founder, Assessment)
-- Contact: halima@ilmora.site
+- Contact: halima@ilmora.website
 - Business model: Annual licences per state board
 
 ## Stack

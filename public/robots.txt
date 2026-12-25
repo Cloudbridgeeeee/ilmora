@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://ilmora.site/sitemap.xml
+Sitemap: https://ilmora.website/sitemap.xml
